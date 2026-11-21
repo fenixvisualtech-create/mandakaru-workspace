@@ -22,6 +22,13 @@
 @media(max-width:380px){.banner img.banner-logo{display:block}.banner-visual{min-width:70px}}
 
 /* Workspace 3.0: cadastro de contas e progresso por responsável */
+.installment-filters{display:flex;gap:14px;flex-wrap:wrap;align-items:end;margin:18px 0}
+.installment-filters label,.installment-edit-row label{display:flex;flex-direction:column;gap:6px;font-size:12px}
+.installment-filters input,.installment-filters select,.installment-edit-row input{padding:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:8px;max-width:100%}
+.installment-edit-row{display:grid;grid-template-columns:40px 1fr 1fr;gap:12px;align-items:center;border-top:1px solid var(--border);padding:14px 0}
+.installment-edit-row input[type=checkbox]{align-self:start}
+@media(max-width:760px){.installment-table,.installment-table tbody,.installment-table tr,.installment-table td{display:block;width:100%}.installment-table thead{display:none}.installment-table tr{border-bottom:2px solid var(--border);padding:12px 0}.installment-table td{border:0;padding:7px 0}.installment-table td[data-label]:before{content:attr(data-label);display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}.installment-table tr:last-child{border-bottom:0}.installment-table td button{margin:4px 6px 0 0}}
+@media(max-width:760px){.installment-filters{align-items:stretch;flex-direction:column}.installment-edit-row{grid-template-columns:1fr 1fr}.installment-edit-row>strong{grid-column:1/-1}}
 .authactions{display:flex;gap:9px;margin-top:14px;flex-wrap:wrap}
 .profilebox{margin:15px 0 20px;padding:15px;border:1px solid var(--border);border-radius:13px;background:var(--bg)}
 .profilebox h3{margin:0 0 10px;font-size:15px}.profileform{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
